@@ -1,0 +1,14 @@
+name = "portfolio"
+type = "javascript"
+compatibility_date = "2024-01-15"
+
+[build]
+command = "npm run build"
+cwd = "./"
+watch_paths = ["src/**/*.tsx", "src/**/*.ts", "src/**/*.css"]
+
+[build.upload]
+format = "service-worker"
+
+[env.production]
+name = "portfolio-prod"
